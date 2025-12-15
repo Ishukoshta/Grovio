@@ -22,7 +22,7 @@ await connectDb()
 await connectCloudinary()
 
 // Allow multiple origins
-const allowedOrigins = ['http://localhost:5173','https://grovio-backend.vercel.app']
+const allowedOrigins = ['http://localhost:5173','https://grovio-sigma.vercel.app']
 
 app.post('/stripe', express.raw({type: 'application/json'}), stripeWebhooks)
 

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+* {
+    font-family: "Outfit", sans-serif;
+
+}
+
+@theme {
+    --color-primary: #009688;
+    --color-secondary: #00796b;
+
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Primary Color: Teal (#009688)
+Use teal as the main brand color because it is strong, readable, and works well for:
+Logo
+Navigation bar
+Buttons
+Icons
+Important highlights
+Teal feels clean, fresh, and trustworthy. */
+
+/* 🎨 Secondary Color: Lime Green (#AEEA00)
+Use lime green as the accent color to highlight important elements:
+Call-to-action buttons
+Discount tags
+Section highlights
+Icons or badges
+It adds freshness without overwhelming the page. */
+
+/* ⚪ Base / Text / Background Color: White (#FFFFFF)
+
+Use white for:
+Background
+Clean layout
+Space around content
+This keeps everything fresh and easy to read. */
+
+
+/* 📝 Text Color Recommendations
+
+For text, use:
+Dark Teal (#004D47) for heading
+Dark Gray (#333333) for body text
+These give excellent contrast and readability. */
